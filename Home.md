@@ -8,6 +8,6 @@ L'utilisateur peut créer un championnat avec des équipes composées de joueurs
 
 Git sera utilisé pour répartir les tâches entre les membres du groupe, pour produire et mettre à jour un code versionné et pour la rédaction d'un readme ainsi que d'un wiki.
 
-### Présentation technique (selon release xxx)
+### Présentation technique (selon release 1.00)
 1. [Classes développées](https://github.com/romaindonze/Projet-IHCS/wiki/Diagramme-de-classes)
 2. [Création du simulateur (main)](https://github.com/romaindonze/Projet-IHCS/wiki/Simulateur)
