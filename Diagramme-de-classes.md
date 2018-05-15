@@ -51,3 +51,11 @@ string tabLieu[20];
 ```
 
 Les constructeurs/destructeurs ne sont pas comptés mais doivent évidemment être implémentés.
+
+**Une classe "tools" a été développée. Sa structure est décrite ci-dessous.**
+### tools
+Méthodes :
+```c++
+static double GoalMarque(int niveau);
+static bool Compare(Equipe *&First, Equipe *&Next);
+```
