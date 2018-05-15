@@ -1,1 +1,1 @@
-test
+Voici la structure de base fournie par Monsieur Hüsser : 
